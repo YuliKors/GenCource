@@ -3,3 +3,4 @@ test case title: some title
 STR: 1,2,2
 
 test case2
+info about test case2
